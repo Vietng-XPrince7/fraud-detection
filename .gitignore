@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Full dataset KHÔNG push lên GitHub (150MB, có ToS riêng của Kaggle về redistribution)
+data/raw/creditcard.csv
+data/processed/*.csv
+
+# Model artifacts — regenerate được, không cần version control
+models/
+reports/figures/*.png
