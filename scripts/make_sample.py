@@ -1,20 +1,24 @@
 """
-Tạo sample nhỏ từ creditcard.csv gốc để đẩy lên GitHub.
+Tạo sample nhỏ từ creditcard.csv gốc để đẩy lên GitHub / chạy CI.
 
-Cách làm: random 95 normal + 5 fraud (giữ nguyên tỷ lệ ~5% fraud
-để sample giả lập imbalance mà vẫn đủ nhỏ, nhanh để CI/CD chạy).
+Cách làm: random 950 normal + 50 fraud (~5% fraud, giả lập imbalance mà vẫn nhỏ).
+Bản cũ chỉ có 5 fraud: sau khi split theo thời gian, validation/test có thể không còn
+fraud nào -> không tính được PR-AUC. 50 fraud đủ để cả 3 tập đều có fraud.
 """
+
+import os
 
 import pandas as pd
 
 DATA_PATH = "data/raw/creditcard.csv"
 SAMPLE_PATH = "data/raw/creditcard_sample.csv"
-N_NORMAL = 95
-N_FRAUD = 5
+N_NORMAL = 950
+N_FRAUD = 50
 SEED = 42
 
+
 def main():
-    df = pd.read_csv(FULL_PATH)
+    df = pd.read_csv(DATA_PATH)  # bản cũ gọi FULL_PATH chưa định nghĩa -> NameError
 
     normal_sample = df[df["Class"] == 0].sample(n=N_NORMAL, random_state=SEED)
     fraud_sample = df[df["Class"] == 1].sample(n=N_FRAUD, random_state=SEED)
@@ -24,10 +28,12 @@ def main():
         .sort_values("Time")
         .reset_index(drop=True)
     )
+    os.makedirs(os.path.dirname(SAMPLE_PATH), exist_ok=True)
     sample.to_csv(SAMPLE_PATH, index=False)
 
     print(f"Saved {len(sample)} rows to {SAMPLE_PATH} (normal={N_NORMAL}, fraud={N_FRAUD})")
     print(sample["Class"].value_counts())
+
 
 if __name__ == "__main__":
     main()
