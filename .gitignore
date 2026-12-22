@@ -3,9 +3,14 @@ venv/
 env/
 .venv/
 
-# Python cache
+# Python cache & tests
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Secrets & local env
+.env
+.env.*
 
 # Jupyter
 .ipynb_checkpoints/
@@ -14,10 +19,19 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Full dataset KHÔNG push lên GitHub (150MB, có ToS riêng của Kaggle về redistribution)
+# Full datasets (KHÔNG push lên GitHub)
 data/raw/creditcard.csv
-data/processed/*.csv
+data/raw/aml/
+data/aml/
+data/processed/
+*.parquet
 
-# Model artifacts — regenerate được, không cần version control
+# Model & run artifacts
 models/
-reports/figures/*.png
+artifacts/
+*.pt
+*.pth
+wandb/
+feedback_logs/
+baselines/ulb_v1/models/
+reports/v2/*.parquet

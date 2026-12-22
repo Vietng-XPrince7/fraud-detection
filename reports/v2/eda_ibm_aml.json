@@ -1,0 +1,496 @@
+{
+  "elapsed_sec": 85.42,
+  "trans_csv": {
+    "raw_header": "Timestamp,From Bank,Account,To Bank,Account,Amount Received,Receiving Currency,Amount Paid,Payment Currency,Payment Format,Is Laundering",
+    "columns_after_pandas": [
+      "Timestamp",
+      "From Bank",
+      "Account",
+      "To Bank",
+      "Account.1",
+      "Amount Received",
+      "Receiving Currency",
+      "Amount Paid",
+      "Payment Currency",
+      "Payment Format",
+      "Is Laundering"
+    ],
+    "shape": [
+      5078345,
+      11
+    ],
+    "missing_counts": {
+      "Timestamp": 0,
+      "From Bank": 0,
+      "Account": 0,
+      "To Bank": 0,
+      "Account.1": 0,
+      "Amount Received": 0,
+      "Receiving Currency": 0,
+      "Amount Paid": 0,
+      "Payment Currency": 0,
+      "Payment Format": 0,
+      "Is Laundering": 0
+    },
+    "duplicate_rows": 9,
+    "total_self_loops": 591212,
+    "total_self_loop_pct": 11.6418,
+    "receiving_currencies": [
+      "Australian Dollar",
+      "Bitcoin",
+      "Brazil Real",
+      "Canadian Dollar",
+      "Euro",
+      "Mexican Peso",
+      "Ruble",
+      "Rupee",
+      "Saudi Riyal",
+      "Shekel",
+      "Swiss Franc",
+      "UK Pound",
+      "US Dollar",
+      "Yen",
+      "Yuan"
+    ],
+    "payment_currencies": [
+      "Australian Dollar",
+      "Bitcoin",
+      "Brazil Real",
+      "Canadian Dollar",
+      "Euro",
+      "Mexican Peso",
+      "Ruble",
+      "Rupee",
+      "Saudi Riyal",
+      "Shekel",
+      "Swiss Franc",
+      "UK Pound",
+      "US Dollar",
+      "Yen",
+      "Yuan"
+    ],
+    "cross_currency_count": 72170,
+    "cross_currency_pct": 1.4211,
+    "amount_paid_stats": {
+      "min": 1e-06,
+      "p25": 184.48,
+      "median": 1414.54,
+      "p75": 12297.84,
+      "p99": 13524530.705599954,
+      "max": 1046302363293.48
+    },
+    "laundering_float32_rounding_drift_paid": 417,
+    "laundering_float32_rounding_drift_recv": 417,
+    "payment_format_breakdown": [
+      {
+        "payment_format": "ACH",
+        "n_rows": 600797,
+        "n_laundering": 4483,
+        "n_self_loop": 71347,
+        "n_self_loop_laundering": 11,
+        "share_pct": 11.8306,
+        "laundering_rate_pct": 0.7462,
+        "self_loop_rate_pct": 11.8754
+      },
+      {
+        "payment_format": "Bitcoin",
+        "n_rows": 146091,
+        "n_laundering": 56,
+        "n_self_loop": 26317,
+        "n_self_loop_laundering": 0,
+        "share_pct": 2.8767,
+        "laundering_rate_pct": 0.0383,
+        "self_loop_rate_pct": 18.0141
+      },
+      {
+        "payment_format": "Cash",
+        "n_rows": 490891,
+        "n_laundering": 108,
+        "n_self_loop": 1455,
+        "n_self_loop_laundering": 0,
+        "share_pct": 9.6664,
+        "laundering_rate_pct": 0.022,
+        "self_loop_rate_pct": 0.2964
+      },
+      {
+        "payment_format": "Cheque",
+        "n_rows": 1864331,
+        "n_laundering": 324,
+        "n_self_loop": 6066,
+        "n_self_loop_laundering": 0,
+        "share_pct": 36.7114,
+        "laundering_rate_pct": 0.0174,
+        "self_loop_rate_pct": 0.3254
+      },
+      {
+        "payment_format": "Credit Card",
+        "n_rows": 1323324,
+        "n_laundering": 206,
+        "n_self_loop": 4176,
+        "n_self_loop_laundering": 0,
+        "share_pct": 26.0582,
+        "laundering_rate_pct": 0.0156,
+        "self_loop_rate_pct": 0.3156
+      },
+      {
+        "payment_format": "Reinvestment",
+        "n_rows": 481056,
+        "n_laundering": 0,
+        "n_self_loop": 481056,
+        "n_self_loop_laundering": 0,
+        "share_pct": 9.4727,
+        "laundering_rate_pct": 0.0,
+        "self_loop_rate_pct": 100.0
+      },
+      {
+        "payment_format": "Wire",
+        "n_rows": 171855,
+        "n_laundering": 0,
+        "n_self_loop": 795,
+        "n_self_loop_laundering": 0,
+        "share_pct": 3.3841,
+        "laundering_rate_pct": 0.0,
+        "self_loop_rate_pct": 0.4626
+      }
+    ]
+  },
+  "accounts_csv": {
+    "raw_header": "Bank Name,Bank ID,Account Number,Entity ID,Entity Name",
+    "columns": [
+      "Bank Name",
+      "Bank ID",
+      "Account Number",
+      "Entity ID",
+      "Entity Name"
+    ],
+    "shape": [
+      518581,
+      5
+    ],
+    "missing_counts": {
+      "Bank Name": 0,
+      "Bank ID": 0,
+      "Account Number": 0,
+      "Entity ID": 0,
+      "Entity Name": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_bank_account_keys": 0,
+    "unique_entities": 166207,
+    "scientific_notation_check": {
+      "Bank Name": {
+        "count": 0,
+        "examples": []
+      },
+      "Bank ID": {
+        "count": 0,
+        "examples": []
+      },
+      "Account Number": {
+        "count": 19996,
+        "examples": [
+          "808939E80",
+          "804140E30",
+          "80E535540",
+          "802E34550",
+          "8076869E0"
+        ]
+      },
+      "Entity ID": {
+        "count": 20051,
+        "examples": [
+          "80062E240",
+          "8001727E0",
+          "8000E7320",
+          "8000E8640",
+          "8009963E0"
+        ]
+      },
+      "Entity Name": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "suspect_global_or_label_columns": [
+      "Account Number"
+    ],
+    "sample_bank_id_has_leading_zero": 0
+  },
+  "key_match_trans_vs_accounts": {
+    "trans_unique_nodes_raw": 515088,
+    "trans_unique_nodes_stripped": 515088,
+    "from_matched_raw_pct": 0.0,
+    "to_matched_raw_pct": 0.0,
+    "all_matched_raw_pct": 0.0,
+    "from_matched_stripped_pct": 100.0,
+    "to_matched_stripped_pct": 100.0,
+    "all_matched_stripped_pct": 100.0,
+    "trans_from_bank_has_leading_zero": 5078345,
+    "trans_to_bank_has_leading_zero": 5078345,
+    "trans_unique_banks_stripped": 30470
+  },
+  "window_and_daily": {
+    "min_ts": "2022-09-01 00:00:00",
+    "max_ts": "2022-09-18 16:18:00",
+    "before_2022_09_01": {
+      "n_rows": 0,
+      "n_laundering": 0,
+      "laundering_rate_pct": 0.0
+    },
+    "inside_2022_09_01_to_10": {
+      "n_rows": 5077237,
+      "n_laundering": 4522,
+      "laundering_rate_pct": 0.0891
+    },
+    "after_2022_09_10": {
+      "n_rows": 1108,
+      "n_laundering": 655,
+      "laundering_rate_pct": 59.1155
+    },
+    "daily_breakdown": [
+      {
+        "day": "2022-09-01",
+        "n_rows": 1114921,
+        "n_laundering": 322,
+        "laundering_rate_pct": 0.0289
+      },
+      {
+        "day": "2022-09-02",
+        "n_rows": 754449,
+        "n_laundering": 408,
+        "laundering_rate_pct": 0.0541
+      },
+      {
+        "day": "2022-09-03",
+        "n_rows": 207382,
+        "n_laundering": 391,
+        "laundering_rate_pct": 0.1885
+      },
+      {
+        "day": "2022-09-04",
+        "n_rows": 207430,
+        "n_laundering": 407,
+        "laundering_rate_pct": 0.1962
+      },
+      {
+        "day": "2022-09-05",
+        "n_rows": 482650,
+        "n_laundering": 471,
+        "laundering_rate_pct": 0.0976
+      },
+      {
+        "day": "2022-09-06",
+        "n_rows": 482089,
+        "n_laundering": 531,
+        "laundering_rate_pct": 0.1101
+      },
+      {
+        "day": "2022-09-07",
+        "n_rows": 482751,
+        "n_laundering": 497,
+        "laundering_rate_pct": 0.103
+      },
+      {
+        "day": "2022-09-08",
+        "n_rows": 482773,
+        "n_laundering": 539,
+        "laundering_rate_pct": 0.1116
+      },
+      {
+        "day": "2022-09-09",
+        "n_rows": 654467,
+        "n_laundering": 514,
+        "laundering_rate_pct": 0.0785
+      },
+      {
+        "day": "2022-09-10",
+        "n_rows": 208325,
+        "n_laundering": 442,
+        "laundering_rate_pct": 0.2122
+      },
+      {
+        "day": "2022-09-11",
+        "n_rows": 396,
+        "n_laundering": 232,
+        "laundering_rate_pct": 58.5859
+      },
+      {
+        "day": "2022-09-12",
+        "n_rows": 281,
+        "n_laundering": 170,
+        "laundering_rate_pct": 60.4982
+      },
+      {
+        "day": "2022-09-13",
+        "n_rows": 184,
+        "n_laundering": 106,
+        "laundering_rate_pct": 57.6087
+      },
+      {
+        "day": "2022-09-14",
+        "n_rows": 121,
+        "n_laundering": 70,
+        "laundering_rate_pct": 57.8512
+      },
+      {
+        "day": "2022-09-15",
+        "n_rows": 46,
+        "n_laundering": 28,
+        "laundering_rate_pct": 60.8696
+      },
+      {
+        "day": "2022-09-16",
+        "n_rows": 46,
+        "n_laundering": 26,
+        "laundering_rate_pct": 56.5217
+      },
+      {
+        "day": "2022-09-17",
+        "n_rows": 23,
+        "n_laundering": 15,
+        "laundering_rate_pct": 65.2174
+      },
+      {
+        "day": "2022-09-18",
+        "n_rows": 11,
+        "n_laundering": 8,
+        "laundering_rate_pct": 72.7273
+      }
+    ]
+  },
+  "split_estimates": {
+    "keep_all_rows": {
+      "scenario": "keep_all_rows",
+      "total_rows": 5078345,
+      "splits": {
+        "train": {
+          "n_rows": 3046861,
+          "fraction": 0.59997,
+          "n_laundering": 2297,
+          "laundering_rate_pct": 0.07539,
+          "min_ts": "2022-09-01 00:00:00",
+          "max_ts": "2022-09-06 13:35:00"
+        },
+        "val": {
+          "n_rows": 1015920,
+          "fraction": 0.20005,
+          "n_laundering": 1083,
+          "laundering_rate_pct": 0.1066,
+          "min_ts": "2022-09-06 13:36:00",
+          "max_ts": "2022-09-08 16:12:00"
+        },
+        "test": {
+          "n_rows": 1015564,
+          "fraction": 0.19998,
+          "n_laundering": 1797,
+          "laundering_rate_pct": 0.17695,
+          "min_ts": "2022-09-08 16:13:00",
+          "max_ts": "2022-09-18 16:18:00"
+        }
+      }
+    },
+    "strict_window_01_to_10": {
+      "scenario": "strict_window_01_to_10",
+      "total_rows": 5077237,
+      "splits": {
+        "train": {
+          "n_rows": 3046186,
+          "fraction": 0.59997,
+          "n_laundering": 2296,
+          "laundering_rate_pct": 0.07537,
+          "min_ts": "2022-09-01 00:00:00",
+          "max_ts": "2022-09-06 13:33:00"
+        },
+        "val": {
+          "n_rows": 1015633,
+          "fraction": 0.20004,
+          "n_laundering": 1083,
+          "laundering_rate_pct": 0.10663,
+          "min_ts": "2022-09-06 13:34:00",
+          "max_ts": "2022-09-08 16:09:00"
+        },
+        "test": {
+          "n_rows": 1015418,
+          "fraction": 0.19999,
+          "n_laundering": 1143,
+          "laundering_rate_pct": 0.11256,
+          "min_ts": "2022-09-08 16:10:00",
+          "max_ts": "2022-09-10 23:59:00"
+        }
+      }
+    }
+  },
+  "patterns_txt": {
+    "n_blocks": 370,
+    "blocks_without_explicit_end": 0,
+    "raw_header_names": {
+      "BIPARTITE": 49,
+      "CYCLE": 54,
+      "FAN-IN": 40,
+      "FAN-OUT": 48,
+      "GATHER-SCATTER": 51,
+      "RANDOM": 41,
+      "SCATTER-GATHER": 44,
+      "STACK": 43
+    },
+    "normalized_typology_block_counts": {
+      "BIPARTITE": 49,
+      "CYCLE": 54,
+      "FAN-IN": 40,
+      "FAN-OUT": 48,
+      "GATHER-SCATTER": 51,
+      "RANDOM": 41,
+      "SCATTER-GATHER": 44,
+      "STACK": 43
+    },
+    "tx_line_counts_by_typology": {
+      "BIPARTITE": 263,
+      "CYCLE": 287,
+      "FAN-IN": 318,
+      "FAN-OUT": 342,
+      "GATHER-SCATTER": 716,
+      "RANDOM": 191,
+      "SCATTER-GATHER": 626,
+      "STACK": 466
+    },
+    "total_tx_lines": 3209,
+    "label_values_in_patterns": {
+      "1": 3209
+    },
+    "leading_zero_bank_lines": 3209,
+    "amount_fields_gt2_decimals": 2,
+    "max_amount_significant_digits": 12,
+    "tx_before_main_window": 0,
+    "tx_in_main_window": 2554,
+    "tx_after_main_window": 655,
+    "blocks_starting_in_window_with_post_day10_tx": 102,
+    "post_day10_txs_inside_inwindow_blocks": 645,
+    "malformed_lines_count": 0,
+    "malformed_examples": [],
+    "orphan_lines": 0
+  },
+  "subgraph_2hop_causal_30_samples": {
+    "with_self_loops": {
+      "include_self_loops": true,
+      "n_sampled_targets": 30,
+      "min": 18,
+      "p25": 124.75,
+      "median": 360.0,
+      "p75": 512.75,
+      "p95": 136206.34999999983,
+      "max": 296897,
+      "mean": 19346.0
+    },
+    "without_self_loops": {
+      "include_self_loops": false,
+      "n_sampled_targets": 30,
+      "min": 68,
+      "p25": 355.0,
+      "median": 554.0,
+      "p75": 9352.5,
+      "p95": 170540.45,
+      "max": 277376,
+      "mean": 32253.1
+    }
+  }
+}

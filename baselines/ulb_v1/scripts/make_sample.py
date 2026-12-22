@@ -10,8 +10,12 @@ import os
 
 import pandas as pd
 
-DATA_PATH = "data/raw/creditcard.csv"
-SAMPLE_PATH = "data/raw/creditcard_sample.csv"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+REPO_ROOT = os.path.abspath(os.path.join(BASE_DIR, "..", ".."))
+_LOCAL_DATA = os.path.join(BASE_DIR, "data", "raw", "creditcard.csv")
+_ROOT_DATA = os.path.join(REPO_ROOT, "data", "raw", "creditcard.csv")
+DATA_PATH = _LOCAL_DATA if os.path.exists(_LOCAL_DATA) else _ROOT_DATA
+SAMPLE_PATH = os.path.join(BASE_DIR, "data", "raw", "creditcard_sample.csv")
 N_NORMAL = 950
 N_FRAUD = 50
 SEED = 42

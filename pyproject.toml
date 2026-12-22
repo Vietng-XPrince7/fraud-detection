@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests", "baselines/ulb_v1/tests"]
+pythonpath = ["."]
+addopts = "-q"

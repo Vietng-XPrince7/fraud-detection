@@ -25,8 +25,9 @@ from sklearn.metrics import (
 
 from data import load_data, time_split, split_xy
 
-MODEL_DIR = "models"
-REPORT_PATH = "reports/results.json"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+MODEL_DIR = os.path.join(BASE_DIR, "models")
+REPORT_PATH = os.path.join(BASE_DIR, "reports", "results.json")
 THRESHOLDS_PATH = os.path.join(MODEL_DIR, "thresholds.json")
 
 # Business cost giả định - CHỈNH LẠI theo số liệu thực tế của công ty bạn.

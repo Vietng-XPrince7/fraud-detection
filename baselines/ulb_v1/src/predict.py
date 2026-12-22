@@ -11,12 +11,18 @@ mọi ca từ review trở lên đều đi qua manual review.
 
 import json
 import os
+import sys
 import warnings
 
 import joblib
 import pandas as pd
 
-MODEL_DIR = "models"
+SRC_DIR = os.path.dirname(os.path.abspath(__file__))
+if SRC_DIR not in sys.path:
+    sys.path.insert(0, SRC_DIR)
+
+BASE_DIR = os.path.abspath(os.path.join(SRC_DIR, ".."))
+MODEL_DIR = os.path.join(BASE_DIR, "models")
 THRESHOLDS_PATH = os.path.join(MODEL_DIR, "thresholds.json")
 
 DEFAULT_THRESHOLDS = {"auto_block": 0.90, "review": 0.35}  # chỉ là ví dụ khởi đầu

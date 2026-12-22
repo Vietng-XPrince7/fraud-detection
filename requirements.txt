@@ -1,6 +1,19 @@
+# Core (V1 ULB + V2 shared)
 numpy
 pandas
 scikit-learn>=1.3
 xgboost>=2.0
 joblib
 pytest
+pyarrow
+PyYAML>=6.0
+pydantic>=2.7
+
+# V2 Optional — install as needed per milestone / Modal image:
+# torch (CPU local / CUDA on Modal)
+# torch-geometric
+# wandb
+# modal
+# streamlit
+# pyvis
+# Jinja2

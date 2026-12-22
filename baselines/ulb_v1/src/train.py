@@ -26,7 +26,8 @@ from sklearn.model_selection import TimeSeriesSplit
 from data import load_data, time_split, split_xy
 from features import FraudFeatureBuilder
 
-MODEL_DIR = "models"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+MODEL_DIR = os.path.join(BASE_DIR, "models")
 SEED = 42
 
 XGB_PARAMS = dict(

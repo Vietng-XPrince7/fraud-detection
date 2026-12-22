@@ -12,8 +12,12 @@ import os
 
 import pandas as pd
 
-RAW_DIR = "data/raw"
-FULL_DATA_PATH = os.path.join(RAW_DIR, "creditcard.csv")
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+REPO_ROOT = os.path.abspath(os.path.join(BASE_DIR, "..", ".."))
+RAW_DIR = os.path.join(BASE_DIR, "data", "raw")
+_LOCAL_FULL_DATA = os.path.join(RAW_DIR, "creditcard.csv")
+_ROOT_FULL_DATA = os.path.join(REPO_ROOT, "data", "raw", "creditcard.csv")
+FULL_DATA_PATH = _LOCAL_FULL_DATA if os.path.exists(_LOCAL_FULL_DATA) else _ROOT_FULL_DATA
 SAMPLE_DATA_PATH = os.path.join(RAW_DIR, "creditcard_sample.csv")
 
 
