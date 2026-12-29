@@ -1,0 +1,806 @@
+{
+  "top_fn": [
+    {
+      "tx_id": 4429998,
+      "timestamp_str": "2022-09-09 07:32:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 44.76,
+      "is_laundering": 1,
+      "p_cal": 6.664004861875683e-05
+    },
+    {
+      "tx_id": 4812926,
+      "timestamp_str": "2022-09-09 21:53:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 2847.6681492397506,
+      "is_laundering": 1,
+      "p_cal": 6.664004861875683e-05
+    },
+    {
+      "tx_id": 4881367,
+      "timestamp_str": "2022-09-10 00:20:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 173.52,
+      "is_laundering": 1,
+      "p_cal": 0.00011728691898992505
+    },
+    {
+      "tx_id": 5036751,
+      "timestamp_str": "2022-09-10 18:57:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 177.91,
+      "is_laundering": 1,
+      "p_cal": 0.00011728691898992505
+    },
+    {
+      "tx_id": 4367519,
+      "timestamp_str": "2022-09-09 05:12:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 485.3,
+      "is_laundering": 1,
+      "p_cal": 0.00019803744888158352
+    },
+    {
+      "tx_id": 4375207,
+      "timestamp_str": "2022-09-09 05:28:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 2530.34875,
+      "is_laundering": 1,
+      "p_cal": 0.00019803744888158352
+    },
+    {
+      "tx_id": 5067711,
+      "timestamp_str": "2022-09-10 22:46:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 31.83,
+      "is_laundering": 1,
+      "p_cal": 0.00019803744888158352
+    },
+    {
+      "tx_id": 4567816,
+      "timestamp_str": "2022-09-09 12:41:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 12.127958746042061,
+      "is_laundering": 1,
+      "p_cal": 0.00019803744888158352
+    },
+    {
+      "tx_id": 4543768,
+      "timestamp_str": "2022-09-09 11:47:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 167.47,
+      "is_laundering": 1,
+      "p_cal": 0.00019803744888158352
+    },
+    {
+      "tx_id": 4259316,
+      "timestamp_str": "2022-09-09 01:08:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 3572.36,
+      "is_laundering": 1,
+      "p_cal": 0.00020911752404851526
+    },
+    {
+      "tx_id": 4982954,
+      "timestamp_str": "2022-09-10 12:10:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 79.71642835683492,
+      "is_laundering": 1,
+      "p_cal": 0.00020911752404851526
+    },
+    {
+      "tx_id": 4377491,
+      "timestamp_str": "2022-09-09 05:34:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 129.99,
+      "is_laundering": 1,
+      "p_cal": 0.00020911752404851526
+    },
+    {
+      "tx_id": 4575336,
+      "timestamp_str": "2022-09-09 12:57:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 55226.866902461115,
+      "is_laundering": 1,
+      "p_cal": 0.00020911752404851526
+    },
+    {
+      "tx_id": 4621944,
+      "timestamp_str": "2022-09-09 14:43:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 10.074916040224288,
+      "is_laundering": 1,
+      "p_cal": 0.0002625705658395694
+    },
+    {
+      "tx_id": 4962803,
+      "timestamp_str": "2022-09-10 09:41:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 53.901639322774905,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 5040444,
+      "timestamp_str": "2022-09-10 19:24:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 1740.988984204778,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 4480802,
+      "timestamp_str": "2022-09-09 09:24:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 503.844375,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 4679766,
+      "timestamp_str": "2022-09-09 16:53:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 493.82785949563765,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 4264443,
+      "timestamp_str": "2022-09-09 01:19:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 856.37,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 5015157,
+      "timestamp_str": "2022-09-10 16:14:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 117.89,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 4339186,
+      "timestamp_str": "2022-09-09 04:08:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 5841.37,
+      "is_laundering": 1,
+      "p_cal": 0.0004223658988271224
+    },
+    {
+      "tx_id": 4407872,
+      "timestamp_str": "2022-09-09 06:41:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 24090.028108540435,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4832832,
+      "timestamp_str": "2022-09-09 22:38:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 124.0113851879562,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4752767,
+      "timestamp_str": "2022-09-09 19:36:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 251.73,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4996107,
+      "timestamp_str": "2022-09-10 13:51:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 24978.04,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4519230,
+      "timestamp_str": "2022-09-09 10:51:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 182.7865009463866,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4443204,
+      "timestamp_str": "2022-09-09 08:01:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 1778.9736973838294,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4508518,
+      "timestamp_str": "2022-09-09 10:27:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 56.64,
+      "is_laundering": 1,
+      "p_cal": 0.0006405030860603237
+    },
+    {
+      "tx_id": 4163492,
+      "timestamp_str": "2022-09-08 21:21:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 1362.881875,
+      "is_laundering": 1,
+      "p_cal": 0.0006522549385016772
+    },
+    {
+      "tx_id": 4541739,
+      "timestamp_str": "2022-09-09 11:42:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 603417.3420378729,
+      "is_laundering": 1,
+      "p_cal": 0.0006522549385016772
+    },
+    {
+      "tx_id": 4437476,
+      "timestamp_str": "2022-09-09 07:49:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 282.45,
+      "is_laundering": 1,
+      "p_cal": 0.0007831875734238349
+    },
+    {
+      "tx_id": 4964225,
+      "timestamp_str": "2022-09-10 09:52:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 71683.85,
+      "is_laundering": 1,
+      "p_cal": 0.0007831875734238349
+    },
+    {
+      "tx_id": 4845778,
+      "timestamp_str": "2022-09-09 23:08:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 1177.77,
+      "is_laundering": 1,
+      "p_cal": 0.0007831875734238349
+    },
+    {
+      "tx_id": 4970965,
+      "timestamp_str": "2022-09-10 10:42:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 21451.195206423356,
+      "is_laundering": 1,
+      "p_cal": 0.0009606147934678194
+    },
+    {
+      "tx_id": 4783011,
+      "timestamp_str": "2022-09-09 20:45:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 6374.88,
+      "is_laundering": 1,
+      "p_cal": 0.0014097744360902255
+    },
+    {
+      "tx_id": 4846100,
+      "timestamp_str": "2022-09-09 23:08:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 4900.2425,
+      "is_laundering": 1,
+      "p_cal": 0.0014097744360902255
+    },
+    {
+      "tx_id": 4536698,
+      "timestamp_str": "2022-09-09 11:30:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 299.49081666025234,
+      "is_laundering": 1,
+      "p_cal": 0.0014097744360902255
+    },
+    {
+      "tx_id": 4549492,
+      "timestamp_str": "2022-09-09 12:00:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 4397.158125,
+      "is_laundering": 1,
+      "p_cal": 0.0014097744360902255
+    },
+    {
+      "tx_id": 4369434,
+      "timestamp_str": "2022-09-09 05:16:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 21.5,
+      "is_laundering": 1,
+      "p_cal": 0.0014097744360902255
+    },
+    {
+      "tx_id": 4650546,
+      "timestamp_str": "2022-09-09 15:48:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 2.28,
+      "is_laundering": 1,
+      "p_cal": 0.0014179369018078695
+    },
+    {
+      "tx_id": 4404224,
+      "timestamp_str": "2022-09-09 06:33:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 84.11061630829944,
+      "is_laundering": 1,
+      "p_cal": 0.0014179369018078695
+    },
+    {
+      "tx_id": 4224360,
+      "timestamp_str": "2022-09-09 00:10:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 782.6576044112477,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4213735,
+      "timestamp_str": "2022-09-08 23:57:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 362.67717713004464,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4603494,
+      "timestamp_str": "2022-09-09 14:02:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 19.64,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4975095,
+      "timestamp_str": "2022-09-10 11:12:00",
+      "payment_format": "Credit Card",
+      "amount_paid_usd": 36.496774190227256,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4729471,
+      "timestamp_str": "2022-09-09 18:43:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 105.99328336676987,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4687061,
+      "timestamp_str": "2022-09-09 17:09:00",
+      "payment_format": "Bitcoin",
+      "amount_paid_usd": 4484.0,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4798810,
+      "timestamp_str": "2022-09-09 21:21:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 2838.551673969779,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4208241,
+      "timestamp_str": "2022-09-08 23:40:00",
+      "payment_format": "Cheque",
+      "amount_paid_usd": 43080.27776098384,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    },
+    {
+      "tx_id": 4445116,
+      "timestamp_str": "2022-09-09 08:06:00",
+      "payment_format": "Cash",
+      "amount_paid_usd": 2921.5,
+      "is_laundering": 1,
+      "p_cal": 0.001443001443001443
+    }
+  ],
+  "top_fp": [
+    {
+      "tx_id": 5010932,
+      "timestamp_str": "2022-09-10 15:43:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 11892.078736807447,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5001635,
+      "timestamp_str": "2022-09-10 14:34:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 12273.495218263693,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4979541,
+      "timestamp_str": "2022-09-10 11:46:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 2730.8020870380296,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4966627,
+      "timestamp_str": "2022-09-10 10:10:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 3983.210586742829,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4921221,
+      "timestamp_str": "2022-09-10 04:36:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 18242.35339317652,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5041220,
+      "timestamp_str": "2022-09-10 19:30:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 10226.66978536786,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4913429,
+      "timestamp_str": "2022-09-10 03:40:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 13553.79,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5012420,
+      "timestamp_str": "2022-09-10 15:54:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 8863.11225160754,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4982175,
+      "timestamp_str": "2022-09-10 12:05:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 8483.57,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4953673,
+      "timestamp_str": "2022-09-10 08:33:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 16176.469124348749,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5000274,
+      "timestamp_str": "2022-09-10 14:23:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 6203.304668117513,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4982307,
+      "timestamp_str": "2022-09-10 12:06:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 11375.04,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4979789,
+      "timestamp_str": "2022-09-10 11:47:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9225.777257353335,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4990785,
+      "timestamp_str": "2022-09-10 13:10:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9964.43,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4958156,
+      "timestamp_str": "2022-09-10 09:07:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9146.51,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4992334,
+      "timestamp_str": "2022-09-10 13:22:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 6014.494957770273,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4934711,
+      "timestamp_str": "2022-09-10 06:16:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 8799.61,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4993672,
+      "timestamp_str": "2022-09-10 13:32:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9336.579231250736,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4968822,
+      "timestamp_str": "2022-09-10 10:27:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 7412.78,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4925633,
+      "timestamp_str": "2022-09-10 05:08:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 14371.256143354653,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4967067,
+      "timestamp_str": "2022-09-10 10:14:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 10593.88,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4492667,
+      "timestamp_str": "2022-09-09 09:51:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 11898.33,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5013302,
+      "timestamp_str": "2022-09-10 16:00:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9870.013829418805,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4977200,
+      "timestamp_str": "2022-09-10 11:28:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 5353.664969021312,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5009423,
+      "timestamp_str": "2022-09-10 15:31:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 14654.26919914253,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5019069,
+      "timestamp_str": "2022-09-10 16:43:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 12460.639786388805,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4993223,
+      "timestamp_str": "2022-09-10 13:29:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 19916.112010706933,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4975649,
+      "timestamp_str": "2022-09-10 11:16:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 13684.767567842106,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4943632,
+      "timestamp_str": "2022-09-10 07:22:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 17893.51,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4975512,
+      "timestamp_str": "2022-09-10 11:15:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 8458.174083893837,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4615386,
+      "timestamp_str": "2022-09-09 14:29:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 16986.56,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4943591,
+      "timestamp_str": "2022-09-10 07:21:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 19314.646967726316,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4926602,
+      "timestamp_str": "2022-09-10 05:15:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 16720.71,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4975168,
+      "timestamp_str": "2022-09-10 11:13:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 7564.12,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5028089,
+      "timestamp_str": "2022-09-10 17:52:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 10669.064910486768,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5012195,
+      "timestamp_str": "2022-09-10 15:52:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9295.84525532108,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4478267,
+      "timestamp_str": "2022-09-09 09:19:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 6187.379888532692,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5069322,
+      "timestamp_str": "2022-09-10 22:58:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 11103.67939347295,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 4969168,
+      "timestamp_str": "2022-09-10 10:29:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9414.103942776452,
+      "is_laundering": 0,
+      "p_cal": 0.5476190476190477
+    },
+    {
+      "tx_id": 5001461,
+      "timestamp_str": "2022-09-10 14:33:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9327.71,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 4490774,
+      "timestamp_str": "2022-09-09 09:47:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9717.67,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 4939808,
+      "timestamp_str": "2022-09-10 06:53:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 9180.766842409676,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 5037512,
+      "timestamp_str": "2022-09-10 19:02:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 17952.677588471746,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 4556821,
+      "timestamp_str": "2022-09-09 12:16:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 5941.31,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 4919744,
+      "timestamp_str": "2022-09-10 04:26:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 17826.470577681157,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 4581031,
+      "timestamp_str": "2022-09-09 13:11:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 11635.26,
+      "is_laundering": 0,
+      "p_cal": 0.5294117647058824
+    },
+    {
+      "tx_id": 5075918,
+      "timestamp_str": "2022-09-10 23:49:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 7448.118277111738,
+      "is_laundering": 0,
+      "p_cal": 0.5
+    },
+    {
+      "tx_id": 5026561,
+      "timestamp_str": "2022-09-10 17:40:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 7851.861953744699,
+      "is_laundering": 0,
+      "p_cal": 0.5
+    },
+    {
+      "tx_id": 5067242,
+      "timestamp_str": "2022-09-10 22:42:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 16604.359024619844,
+      "is_laundering": 0,
+      "p_cal": 0.5
+    },
+    {
+      "tx_id": 4877355,
+      "timestamp_str": "2022-09-10 00:13:00",
+      "payment_format": "ACH",
+      "amount_paid_usd": 10690.778057884272,
+      "is_laundering": 0,
+      "p_cal": 0.5
+    }
+  ]
+}
