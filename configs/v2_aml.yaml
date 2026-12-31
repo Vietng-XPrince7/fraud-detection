@@ -58,7 +58,7 @@ triage:
 explainer:
   num_hops: 2
   top_m_edges: 20
-  fidelity_k_list: [1, 3, 5, 10]
+  fidelity_k_list: [5, 10, 20]
   random_seeds: 20
 
 copilot:

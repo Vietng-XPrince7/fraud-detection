@@ -1,0 +1,694 @@
+{
+  "schema_version": 1,
+  "mode": "m3_5_test",
+  "device": "cpu",
+  "torch_version": "2.6.0+cpu",
+  "pyg_version": "2.8.1",
+  "inputs": {
+    "transactions": "data\\processed\\hi_small_check\\transactions.parquet",
+    "checkpoint": "reports\\v2\\m3_gnn_real\\gnn_model.pt",
+    "test_predictions": "reports\\v2\\m3_gnn_real\\gnn_preds_test.parquet",
+    "ground_truth": "data\\processed\\hi_small_check\\pattern_labels_eval.parquet"
+  },
+  "sampling": {
+    "priority_formula": "prob_x_log1p_amount",
+    "n_test_predictions": 1015418,
+    "top_alerts_requested": 100,
+    "per_typology_requested": 5,
+    "min_non_ach_requested": 25,
+    "n_selected_by_typology": {
+      "FAN-OUT": 5,
+      "FAN-IN": 5,
+      "CYCLE": 5,
+      "SCATTER-GATHER": 5,
+      "GATHER-SCATTER": 5,
+      "BIPARTITE": 5,
+      "STACK": 5,
+      "RANDOM": 5
+    }
+  },
+  "settings": {
+    "seed": 42,
+    "fanouts": [
+      15,
+      10
+    ],
+    "mask_epochs": 40,
+    "examples_top_k": 20,
+    "fidelity_k": [
+      5,
+      10,
+      20
+    ],
+    "random_trials": 20,
+    "fan_threshold": 3,
+    "fan_window_seconds": 3600,
+    "branch_threshold": 2
+  },
+  "metric_definitions": {
+    "fidelity_plus": "raw sigmoid p(full) minus p(after deleting top k historical transactions)",
+    "fidelity_minus": "raw sigmoid p(full) minus p(after retaining top k historical transactions)",
+    "effective_k": "min(requested k, number of sampled historical transactions)",
+    "self_loop": "self-loops with history enter the empty ablation and have no ranked interventions",
+    "random_deletion_std": "mean of within-alert standard deviations over matched-k deletions",
+    "confidence_interval": "95% percentile bootstrap over paired alert-level deltas (2,000 draws)",
+    "empty_ablation": "remove all historical MP edges, preserving target attributes and bank IDs",
+    "empty_history_replay": "M3 batched calls can apply convolution updates on isolated nodes; M4 scores each target alone",
+    "structural_agreement": "any overlap on targets with a known typology, using only the ranked prefix plus target"
+  },
+  "m3_replay": {
+    "with_history": {
+      "n": 139,
+      "max_abs_raw_probability_diff": 8.151412334012065e-08
+    },
+    "empty_history": {
+      "n": 0,
+      "max_abs_raw_probability_diff": null
+    }
+  },
+  "top_alerts": {
+    "fidelity": {
+      "all": {
+        "n": 100,
+        "n_with_history": 100,
+        "n_explained": 100,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9937475793696444,
+          "empty_probability": 0.7402184672108141,
+          "empty_delta_probability": 0.25352911215883034,
+          "empty_delta_logit": 4.018852410614491
+        },
+        "by_k": {
+          "5": {
+            "n": 100,
+            "n_at_requested_k": 100,
+            "effective_k": 5.0,
+            "fidelity_plus": 0.014857125213463274,
+            "fidelity_minus": 0.017353601414419873,
+            "fidelity_plus_logit": 0.3924603405594826,
+            "fidelity_minus_logit": 0.5868242582678795,
+            "random_deletion_mean": 0.000719692194547552,
+            "random_deletion_std": 0.0016087360173818808,
+            "random_deletion_logit_mean": 0.058051445543766025,
+            "random_deletion_logit_std": 0.14876675628762392,
+            "delta_fidelity_vs_random": 0.014137433018915724,
+            "delta_fidelity_vs_random_logit": 0.3344088950157165,
+            "delta_fidelity_vs_random_ci95": [
+              0.004324449009005755,
+              0.027164684749855002
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.17618041335940363,
+              0.5155206722557544
+            ]
+          },
+          "10": {
+            "n": 100,
+            "n_at_requested_k": 100,
+            "effective_k": 10.0,
+            "fidelity_plus": 0.04106725795474391,
+            "fidelity_minus": 0.008006881062624514,
+            "fidelity_plus_logit": 0.7875463452376426,
+            "fidelity_minus_logit": 0.3245694836974144,
+            "random_deletion_mean": 0.004543774115267567,
+            "random_deletion_std": 0.006681899276246625,
+            "random_deletion_logit_mean": 0.1683160938145593,
+            "random_deletion_logit_std": 0.24638504487658622,
+            "delta_fidelity_vs_random": 0.03652348383947634,
+            "delta_fidelity_vs_random_logit": 0.6192302514230832,
+            "delta_fidelity_vs_random_ci95": [
+              0.019850126937341794,
+              0.05662569753789704
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.3966770447731251,
+              0.8676662669878451
+            ]
+          },
+          "20": {
+            "n": 100,
+            "n_at_requested_k": 90,
+            "effective_k": 19.61,
+            "fidelity_plus": 0.07494841806761805,
+            "fidelity_minus": 0.0015795023838437393,
+            "fidelity_plus_logit": 1.329138710796833,
+            "fidelity_minus_logit": 0.15878882884979248,
+            "random_deletion_mean": 0.03729002659535754,
+            "random_deletion_std": 0.008615946867464025,
+            "random_deletion_logit_mean": 0.6678427302390335,
+            "random_deletion_logit_std": 0.27619121930948104,
+            "delta_fidelity_vs_random": 0.03765839147226054,
+            "delta_fidelity_vs_random_logit": 0.6612959805577994,
+            "delta_fidelity_vs_random_ci95": [
+              0.02111263464555057,
+              0.056119775400770865
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.42421579036638146,
+              0.9149651336643846
+            ]
+          }
+        }
+      },
+      "ACH": {
+        "n": 67,
+        "n_with_history": 67,
+        "n_explained": 67,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9940119095003204,
+          "empty_probability": 0.7510831312772741,
+          "empty_delta_probability": 0.24292877822304615,
+          "empty_delta_logit": 4.000324499251238
+        },
+        "by_k": {
+          "5": {
+            "n": 67,
+            "n_at_requested_k": 67,
+            "effective_k": 5.0,
+            "fidelity_plus": 0.022337401504111995,
+            "fidelity_minus": 0.00636753278556296,
+            "fidelity_plus_logit": 0.6174595093549188,
+            "fidelity_minus_logit": 0.3036094975115648,
+            "random_deletion_mean": 0.0010452452680816847,
+            "random_deletion_std": 0.002139442151062043,
+            "random_deletion_logit_mean": 0.08348259507720149,
+            "random_deletion_logit_std": 0.1835430019626098,
+            "delta_fidelity_vs_random": 0.021292156236030313,
+            "delta_fidelity_vs_random_logit": 0.5339769142777173,
+            "delta_fidelity_vs_random_ci95": [
+              0.006776280444343115,
+              0.039794720697117536
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.3018309330228549,
+              0.7784942747274439
+            ]
+          },
+          "10": {
+            "n": 67,
+            "n_at_requested_k": 67,
+            "effective_k": 10.0,
+            "fidelity_plus": 0.060270583625539144,
+            "fidelity_minus": 0.0013029341907462267,
+            "fidelity_plus_logit": 1.1714538802017471,
+            "fidelity_minus_logit": 0.12743528921212724,
+            "random_deletion_mean": 0.006736433362842147,
+            "random_deletion_std": 0.009588573240666542,
+            "random_deletion_logit_mean": 0.24819785144819476,
+            "random_deletion_logit_std": 0.3129538438883844,
+            "delta_fidelity_vs_random": 0.05353415026269699,
+            "delta_fidelity_vs_random_logit": 0.9232560287535525,
+            "delta_fidelity_vs_random_ci95": [
+              0.028338827154300607,
+              0.0813414875181596
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.6088100650180966,
+              1.240338188485423
+            ]
+          },
+          "20": {
+            "n": 67,
+            "n_at_requested_k": 57,
+            "effective_k": 19.417910447761194,
+            "fidelity_plus": 0.10844314687038334,
+            "fidelity_minus": 0.0011144635398266701,
+            "fidelity_plus_logit": 1.8873897279376415,
+            "fidelity_minus_logit": 0.10669474459406156,
+            "random_deletion_mean": 0.05545650697013325,
+            "random_deletion_std": 0.012024039348918311,
+            "random_deletion_logit_mean": 0.9859708125244326,
+            "random_deletion_logit_std": 0.3188740223329053,
+            "delta_fidelity_vs_random": 0.05298663990025009,
+            "delta_fidelity_vs_random_logit": 0.9014189154132087,
+            "delta_fidelity_vs_random_ci95": [
+              0.030096302196597154,
+              0.07955912178311017
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.5894886005625352,
+              1.2273854059536955
+            ]
+          }
+        }
+      },
+      "non-ACH": {
+        "n": 33,
+        "n_with_history": 33,
+        "n_explained": 33,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9932109091043326,
+          "empty_probability": 0.7181599068334558,
+          "empty_delta_probability": 0.27505100227087703,
+          "empty_delta_logit": 4.056469685200489
+        },
+        "by_k": {
+          "5": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 5.0,
+            "fidelity_plus": -0.00033010240694473765,
+            "fidelity_minus": 0.039658649842705125,
+            "fidelity_plus_logit": -0.0643561536615545,
+            "fidelity_minus_logit": 1.161836045257973,
+            "random_deletion_mean": 5.8720802826737056e-05,
+            "random_deletion_std": 0.0005312417459706424,
+            "random_deletion_logit_mean": 0.006418505581942542,
+            "random_deletion_logit_std": 0.07816043931113748,
+            "delta_fidelity_vs_random": -0.00038882320977147466,
+            "delta_fidelity_vs_random_logit": -0.07077465924349705,
+            "delta_fidelity_vs_random_ci95": [
+              -0.0009103424994928412,
+              0.00019977916744810733
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.14940516399614753,
+              0.014315046342936334
+            ]
+          },
+          "10": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 10.0,
+            "fidelity_plus": 0.0020786876534323855,
+            "fidelity_minus": 0.02161792471158952,
+            "fidelity_plus_logit": 0.008097713643854315,
+            "fidelity_minus_logit": 0.7248116361372399,
+            "random_deletion_mean": 9.201140049493225e-05,
+            "random_deletion_std": 0.000780470318181947,
+            "random_deletion_logit_mean": 0.006131919225056982,
+            "random_deletion_logit_std": 0.11123021051929903,
+            "delta_fidelity_vs_random": 0.0019866762529374537,
+            "delta_fidelity_vs_random_logit": 0.001965794418797332,
+            "delta_fidelity_vs_random_ci95": [
+              -0.0008495695353393396,
+              0.006304449711991705
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.16522613321289872,
+              0.20751249873276903
+            ]
+          },
+          "20": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 20.0,
+            "fidelity_plus": 0.006943968680185558,
+            "fidelity_minus": 0.0025236721580602136,
+            "fidelity_plus_logit": 0.19571997902610086,
+            "fidelity_minus_logit": 0.2645556059750644,
+            "random_deletion_mean": 0.0004065664405098628,
+            "random_deletion_std": 0.0016964863748144138,
+            "random_deletion_logit_mean": 0.021946320750496615,
+            "random_deletion_logit_std": 0.18953219498919538,
+            "delta_fidelity_vs_random": 0.006537402239675695,
+            "delta_fidelity_vs_random_logit": 0.17377365827560423,
+            "delta_fidelity_vs_random_ci95": [
+              0.0005559115511453993,
+              0.014283805615669092
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.08799745307727298,
+              0.4812085872437012
+            ]
+          }
+        }
+      }
+    },
+    "structural_agreement": {
+      "overall": {
+        "n": 1,
+        "n_matched": 1,
+        "rate": 1.0
+      },
+      "supported_only": {
+        "n": 1,
+        "n_matched": 1,
+        "rate": 1.0
+      },
+      "by_typology": {
+        "FAN-OUT": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "FAN-IN": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "CYCLE": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "SCATTER-GATHER": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "GATHER-SCATTER": {
+          "n": 1,
+          "n_matched": 1,
+          "rate": 1.0,
+          "supported": true
+        },
+        "BIPARTITE": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "STACK": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": true
+        },
+        "RANDOM": {
+          "n": 0,
+          "n_matched": 0,
+          "rate": null,
+          "supported": false
+        }
+      }
+    }
+  },
+  "all_sampled": {
+    "fidelity": {
+      "all": {
+        "n": 139,
+        "n_with_history": 139,
+        "n_explained": 139,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9929181505233065,
+          "empty_probability": 0.746611976781353,
+          "empty_delta_probability": 0.24630617374195324,
+          "empty_delta_logit": 3.872338901106402
+        },
+        "by_k": {
+          "5": {
+            "n": 139,
+            "n_at_requested_k": 136,
+            "effective_k": 4.971223021582734,
+            "fidelity_plus": 0.02127680127545929,
+            "fidelity_minus": 0.016882596839709867,
+            "fidelity_plus_logit": 0.5130764809872607,
+            "fidelity_minus_logit": 0.5765400265189383,
+            "random_deletion_mean": 0.006501869547739999,
+            "random_deletion_std": 0.0030279519159591836,
+            "random_deletion_logit_mean": 0.14613144389159385,
+            "random_deletion_logit_std": 0.15519094867118108,
+            "delta_fidelity_vs_random": 0.01477493172771929,
+            "delta_fidelity_vs_random_logit": 0.3669450370956668,
+            "delta_fidelity_vs_random_ci95": [
+              0.006686469247732211,
+              0.02488707053236586
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.22300883638558627,
+              0.5167296688033522
+            ]
+          },
+          "10": {
+            "n": 139,
+            "n_at_requested_k": 136,
+            "effective_k": 9.863309352517986,
+            "fidelity_plus": 0.06028158358936115,
+            "fidelity_minus": 0.007218545471716289,
+            "fidelity_plus_logit": 0.9806044748816773,
+            "fidelity_minus_logit": 0.3008209807838467,
+            "random_deletion_mean": 0.012649925671025904,
+            "random_deletion_std": 0.008872506873165435,
+            "random_deletion_logit_mean": 0.28058656711171537,
+            "random_deletion_logit_std": 0.2574989685941981,
+            "delta_fidelity_vs_random": 0.047631657918335256,
+            "delta_fidelity_vs_random_logit": 0.700017907769962,
+            "delta_fidelity_vs_random_ci95": [
+              0.0294353268523546,
+              0.06860668068695755
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.48158276598471744,
+              0.9303082549508505
+            ]
+          },
+          "20": {
+            "n": 139,
+            "n_at_requested_k": 123,
+            "effective_k": 19.201438848920862,
+            "fidelity_plus": 0.09362695670544169,
+            "fidelity_minus": 0.0013436284443642545,
+            "fidelity_plus_logit": 1.5110162963568092,
+            "fidelity_minus_logit": 0.1321219797614667,
+            "random_deletion_mean": 0.04165186758404976,
+            "random_deletion_std": 0.010863769215811492,
+            "random_deletion_logit_mean": 0.7140619086383058,
+            "random_deletion_logit_std": 0.2801053366589839,
+            "delta_fidelity_vs_random": 0.05197508912139194,
+            "delta_fidelity_vs_random_logit": 0.7969543877185035,
+            "delta_fidelity_vs_random_ci95": [
+              0.03394956077200732,
+              0.07315791910359493
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.5765402703673291,
+              1.026943985464976
+            ]
+          }
+        }
+      },
+      "ACH": {
+        "n": 106,
+        "n_with_history": 106,
+        "n_explained": 106,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9928270087009115,
+          "empty_probability": 0.7554696966707929,
+          "empty_delta_probability": 0.23735731203011845,
+          "empty_delta_logit": 3.8150151664356016
+        },
+        "by_k": {
+          "5": {
+            "n": 106,
+            "n_at_requested_k": 103,
+            "effective_k": 4.962264150943396,
+            "fidelity_plus": 0.028003478836962425,
+            "fidelity_minus": 0.009791938829343422,
+            "fidelity_plus_logit": 0.6928432446043447,
+            "fidelity_minus_logit": 0.3943252282322578,
+            "random_deletion_mean": 0.008507755477760164,
+            "random_deletion_std": 0.003805229610389579,
+            "random_deletion_logit_mean": 0.18962698128988156,
+            "random_deletion_logit_std": 0.17917214498138329,
+            "delta_fidelity_vs_random": 0.019495723359202258,
+            "delta_fidelity_vs_random_logit": 0.5032162633144631,
+            "delta_fidelity_vs_random_ci95": [
+              0.009188420589974051,
+              0.03252003201496983
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.32798088810494486,
+              0.6949476049221909
+            ]
+          },
+          "10": {
+            "n": 106,
+            "n_at_requested_k": 103,
+            "effective_k": 9.820754716981131,
+            "fidelity_plus": 0.07840135307884842,
+            "fidelity_minus": 0.002735719859302926,
+            "fidelity_plus_logit": 1.2833660137576033,
+            "fidelity_minus_logit": 0.16882388996628095,
+            "random_deletion_mean": 0.016559465019398752,
+            "random_deletion_std": 0.011391725800660293,
+            "random_deletion_logit_mean": 0.3660299952273732,
+            "random_deletion_logit_std": 0.3030354687495912,
+            "delta_fidelity_vs_random": 0.061841888059449644,
+            "delta_fidelity_vs_random_logit": 0.9173360185302302,
+            "delta_fidelity_vs_random_ci95": [
+              0.037398030711024786,
+              0.08796483517337021
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.653949862438131,
+              1.184086524975609
+            ]
+          },
+          "20": {
+            "n": 106,
+            "n_at_requested_k": 90,
+            "effective_k": 18.952830188679247,
+            "fidelity_plus": 0.12061316995858748,
+            "fidelity_minus": 0.0009762563448173992,
+            "fidelity_plus_logit": 1.9204953385446712,
+            "fidelity_minus_logit": 0.0908926432987429,
+            "random_deletion_mean": 0.054492385864585775,
+            "random_deletion_std": 0.013717734628574733,
+            "random_deletion_logit_mean": 0.9295318558109257,
+            "random_deletion_logit_std": 0.30830263548071046,
+            "delta_fidelity_vs_random": 0.06612078409400172,
+            "delta_fidelity_vs_random_logit": 0.9909634827337457,
+            "delta_fidelity_vs_random_ci95": [
+              0.04359135590166687,
+              0.09027220927499166
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              0.7245985340730305,
+              1.2582481202378621
+            ]
+          }
+        }
+      },
+      "non-ACH": {
+        "n": 33,
+        "n_with_history": 33,
+        "n_explained": 33,
+        "empty_subgraph_ablation": {
+          "full_probability": 0.9932109091043326,
+          "empty_probability": 0.7181599068334558,
+          "empty_delta_probability": 0.27505100227087703,
+          "empty_delta_logit": 4.056469685200489
+        },
+        "by_k": {
+          "5": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 5.0,
+            "fidelity_plus": -0.00033010240694473765,
+            "fidelity_minus": 0.039658649842705125,
+            "fidelity_plus_logit": -0.0643561536615545,
+            "fidelity_minus_logit": 1.161836045257973,
+            "random_deletion_mean": 5.8720802826737056e-05,
+            "random_deletion_std": 0.0005312417459706424,
+            "random_deletion_logit_mean": 0.006418505581942542,
+            "random_deletion_logit_std": 0.07816043931113748,
+            "delta_fidelity_vs_random": -0.00038882320977147466,
+            "delta_fidelity_vs_random_logit": -0.07077465924349705,
+            "delta_fidelity_vs_random_ci95": [
+              -0.0009103424994928412,
+              0.00019977916744810733
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.14940516399614753,
+              0.014315046342936334
+            ]
+          },
+          "10": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 10.0,
+            "fidelity_plus": 0.0020786876534323855,
+            "fidelity_minus": 0.02161792471158952,
+            "fidelity_plus_logit": 0.008097713643854315,
+            "fidelity_minus_logit": 0.7248116361372399,
+            "random_deletion_mean": 9.201140049493225e-05,
+            "random_deletion_std": 0.000780470318181947,
+            "random_deletion_logit_mean": 0.006131919225056982,
+            "random_deletion_logit_std": 0.11123021051929903,
+            "delta_fidelity_vs_random": 0.0019866762529374537,
+            "delta_fidelity_vs_random_logit": 0.001965794418797332,
+            "delta_fidelity_vs_random_ci95": [
+              -0.0008495695353393396,
+              0.006304449711991705
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.16522613321289872,
+              0.20751249873276903
+            ]
+          },
+          "20": {
+            "n": 33,
+            "n_at_requested_k": 33,
+            "effective_k": 20.0,
+            "fidelity_plus": 0.006943968680185558,
+            "fidelity_minus": 0.0025236721580602136,
+            "fidelity_plus_logit": 0.19571997902610086,
+            "fidelity_minus_logit": 0.2645556059750644,
+            "random_deletion_mean": 0.0004065664405098628,
+            "random_deletion_std": 0.0016964863748144138,
+            "random_deletion_logit_mean": 0.021946320750496615,
+            "random_deletion_logit_std": 0.18953219498919538,
+            "delta_fidelity_vs_random": 0.006537402239675695,
+            "delta_fidelity_vs_random_logit": 0.17377365827560423,
+            "delta_fidelity_vs_random_ci95": [
+              0.0005559115511453993,
+              0.014283805615669092
+            ],
+            "delta_fidelity_vs_random_logit_ci95": [
+              -0.08799745307727298,
+              0.4812085872437012
+            ]
+          }
+        }
+      }
+    },
+    "structural_agreement": {
+      "overall": {
+        "n": 40,
+        "n_matched": 6,
+        "rate": 0.15
+      },
+      "supported_only": {
+        "n": 35,
+        "n_matched": 6,
+        "rate": 0.17142857142857143
+      },
+      "by_typology": {
+        "FAN-OUT": {
+          "n": 5,
+          "n_matched": 0,
+          "rate": 0.0,
+          "supported": true
+        },
+        "FAN-IN": {
+          "n": 5,
+          "n_matched": 0,
+          "rate": 0.0,
+          "supported": true
+        },
+        "CYCLE": {
+          "n": 5,
+          "n_matched": 0,
+          "rate": 0.0,
+          "supported": true
+        },
+        "SCATTER-GATHER": {
+          "n": 5,
+          "n_matched": 1,
+          "rate": 0.2,
+          "supported": true
+        },
+        "GATHER-SCATTER": {
+          "n": 5,
+          "n_matched": 4,
+          "rate": 0.8,
+          "supported": true
+        },
+        "BIPARTITE": {
+          "n": 5,
+          "n_matched": 0,
+          "rate": 0.0,
+          "supported": true
+        },
+        "STACK": {
+          "n": 5,
+          "n_matched": 1,
+          "rate": 0.2,
+          "supported": true
+        },
+        "RANDOM": {
+          "n": 5,
+          "n_matched": 0,
+          "rate": 0.0,
+          "supported": false
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 29.0
+}

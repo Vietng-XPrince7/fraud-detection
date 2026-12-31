@@ -28,6 +28,7 @@ data/processed/
 
 # Model & run artifacts
 models/
+!/src/models/
 artifacts/
 *.pt
 *.pth
